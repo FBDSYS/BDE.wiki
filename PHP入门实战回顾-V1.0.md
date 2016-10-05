@@ -1,5 +1,6 @@
 # PHP基础巩固教程
-# 变量类型
+## 变量
+### 变量类型
 PHP 支持八种原始类型（type）。
 
 四种标量类型：
@@ -18,16 +19,27 @@ object（对象）
 
 resource（资源）
 NULL（空）
-# 变量检测
+### 变量检测
 isset — 检测变量是否设置
 
 isset可以检测变量是否存在；对于NULL,isset也返回false。
-# 变量类型判断
+### 变量类型判断
 gettype — 获取变量的类型
 
 is_
+### 打印调试变量
+echo 字符串
+
+print_r 数组
+
+var_dump 所有类型，打印变量的类型及值
+
 # 参考
 [网易云课堂](http://study.163.com/course/introduction/550009.htm#/courseDetail)
+
+[布尔教育](http://www.itbool.com)
+
+[学习论坛](http://www.zixue.it)
 
 [菜鸟教程](http://www.runoob.com/php/php-tutorial.html)
 
