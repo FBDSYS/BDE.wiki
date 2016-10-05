@@ -18,6 +18,11 @@ object（对象）
 
 resource（资源）
 NULL（空）
+# 变量检测
+
 # 参考
 [网易云课堂](http://study.163.com/course/introduction/550009.htm#/courseDetail)
+
 [菜鸟教程](http://www.runoob.com/php/php-tutorial.html)
+
+[php100中文网](http://www.php100.com/)
