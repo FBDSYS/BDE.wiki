@@ -19,7 +19,13 @@ object（对象）
 resource（资源）
 NULL（空）
 # 变量检测
+isset — 检测变量是否设置
 
+isset可以检测变量是否存在；对于NULL,isset也返回false。
+# 变量类型判断
+gettype — 获取变量的类型
+
+is_
 # 参考
 [网易云课堂](http://study.163.com/course/introduction/550009.htm#/courseDetail)
 
