@@ -33,7 +33,8 @@ echo 字符串
 print_r 数组
 
 var_dump 所有类型，打印变量的类型及值
-
+### 变量类型转换
+php中，变量的类型是可以随时转变的，非常灵活。最常见的是字符串与数字的转换；或是数字/字符串 ——>布尔值得转换。
 # 参考
 [网易云课堂](http://study.163.com/course/introduction/550009.htm#/courseDetail)
 
